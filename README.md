@@ -1,11 +1,11 @@
-# Mine · Android preview 0.3
+# Mine · Android preview 0.4
 
 [Download Mine.apk](https://github.com/Sarth-a-k/Mine/raw/refs/heads/main/Mine.apk)
 
 A personal task board with hanging cards, a Pomodoro timer and a resizable home-screen widget. Test build for phones and tablets running Android 8 or newer with a current Android System WebView. Install over a previous version to keep your tasks.
 
 1. Download and open the APK on your phone. Android may ask you to allow installs from your browser.
-2. Launch **Mine** and add a task. New installations start empty. Upgrades retain existing cards, including any old examples. Each fresh launch picks a room at random. Leaving Pomodoro returns directly to the same room.
+2. Launch **Mine** and add a task. New installations start empty. Upgrades retain existing cards, including any old examples. Each fresh launch picks a room at random. Pomodoro opens over the active board. A single room animation takes you back through the Sunroom door, Night Room photograph or Hallway rug. Reduced motion skips the transitions.
 3. Long-press an empty spot on your home screen, choose **Widgets**, then **Mine → Open tasks**. Drag it onto the screen.
 4. Use the arrows to page through open tasks, tap **+** to start a card or tap the list to open the app.
 
